@@ -1,0 +1,274 @@
+/* Reset dan base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.app {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.demo-section {
+    margin: 30px 0;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #f9f9f9;
+}
+
+.demo-section h2 {
+    color: #333;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* Counter Demo Styles */
+.counter-demo {
+    padding: 15px;
+}
+
+.counter-group {
+    margin: 20px 0;
+    padding: 20px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    background: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.counter-group h3 {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+.counter-group p {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #007bff;
+    margin: 15px 0;
+    padding: 10px;
+    background: #f8f9fa;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.counter-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.counter-button {
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    min-width: 60px;
+    transition: all 0.3s ease;
+}
+
+.counter-button.increment {
+    background: #28a745;
+    color: white;
+}
+
+.counter-button.increment:hover {
+    background: #218838;
+}
+
+.counter-button.decrement {
+    background: #dc3545;
+    color: white;
+}
+
+.counter-button.decrement:hover {
+    background: #c82333;
+}
+
+.counter-button.reset {
+    background: #6c757d;
+    color: white;
+}
+
+.counter-button.reset:hover {
+    background: #5a6268;
+}
+
+/* Form Demo Styles */
+.form-demo {
+    padding: 15px;
+}
+
+.form-group {
+    margin: 20px 0;
+    padding: 20px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    background: white;
+}
+
+.form-group h3 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.form-group form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-group input {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.form-group label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+/* API Demo Styles */
+.api-demo {
+    padding: 15px;
+}
+
+.endpoint-controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.api-demo button {
+    padding: 10px 20px;
+    background: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.api-demo button.active {
+    background: #007bff;
+}
+
+/* Local Storage Styles */
+.local-storage-demo {
+    padding: 15px;
+}
+
+.setting-group {
+    margin: 20px 0;
+    padding: 20px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    background: white;
+}
+
+/* Toggle Demo Styles */
+.toggle-demo {
+    padding: 15px;
+}
+
+.toggle-group {
+    margin: 20px 0;
+    padding: 20px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    background: white;
+}
+
+/* Utility Classes */
+.loading {
+    color: #856404;
+    background: #fff3cd;
+    padding: 15px;
+    border-radius: 4px;
+    margin: 10px 0;
+    border: 1px solid #ffeaa7;
+}
+
+.error {
+    color: #721c24;
+    background: #f8d7da;
+    padding: 15px;
+    border-radius: 4px;
+    margin: 10px 0;
+    border: 1px solid #f5c6cb;
+}
+
+.data-display {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 4px;
+    border: 1px solid #e9ecef;
+    margin: 10px 0;
+}
+
+.data-display pre {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.demo-note {
+    font-style: italic;
+    color: #6c757d;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 2px dashed #dee2e6;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+/* Dark Mode for Toggle */
+.dark-mode {
+    background: #2c3e50;
+    color: #ecf0f1;
+}
+
+.dark-mode .toggle-group {
+    background: #34495e;
+    border-color: #4a6572;
+}
+
+/* General Styles */
+button {
+    padding: 10px 20px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+input, select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    width: 100%;
+}
+
+select {
+    cursor: pointer;
+}
